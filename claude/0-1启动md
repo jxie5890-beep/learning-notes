@@ -5,3 +5,8 @@
 # 安装教程
 - npm install -g @anthropic-ai/claude-code
 - 没commit被漏掉了
+
+
+node：JavaScript 运行环境
+npm：Node 的软件包管理器（下载各种工具包）
+npx：配套的「包运行器」，npm 5.2+ 之后内置，装完 Node.js 就自带
